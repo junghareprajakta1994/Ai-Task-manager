@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Debug (Launch) - TaskManagerApplication",
+            "request": "launch",
+            "mainClass": "com.example.taskmanager.TaskManagerApplication",
+            "projectName": "taskmanager",
+            "cwd": "${workspaceFolder}/backend"
+        },
+        {
+            "type": "java",
+            "name": "Run TaskManagerApplication",
+            "request": "launch",
+            "mainClass": "com.example.taskmanager.TaskManagerApplication",
+            "projectName": "taskmanager",
+            "cwd": "${workspaceFolder}/backend",
+            "console": "internalConsole"
+        }
+    ]
+}
